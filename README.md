@@ -28,3 +28,9 @@ npx serve .
 ```
 
 No build step is required.
+
+## EVKII Studio Ecosystem
+
+- [EVKII](https://evkii.com/) - Operator-led AI marketing and growth agency
+- [MKAIN](https://mkain.com/) - Custom AI agents, AI receptionists, custom apps, and B2B workflow automation
+- [Heath Squier](https://heathsquier.com/) - Founder background and growth leadership
