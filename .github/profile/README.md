@@ -24,7 +24,9 @@ EVKII is led by Heath Squier, a founder-level CMO/CGO and growth operator. The a
 
 ## Links
 
-- Website: https://evkiinc.github.io/
+- EVKII Website: https://evkii.com/
+- MKAIN (Custom AI Agents, Receptionists & Automation): https://mkain.com/
+- GitHub Pages Showcase: https://evkiinc.github.io/
 - Founder background: https://heathsquier.com/
 - Services: https://evkiinc.github.io/services/
 - Work showcase: https://evkiinc.github.io/work/
